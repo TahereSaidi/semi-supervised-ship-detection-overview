@@ -21,7 +21,7 @@ The experiments use four labeled-data settings:
 | 1% | 1,000 | 117,000 |
 | 2% | 2,000 | 116,000 |
 | 5% | 5,000 | 113,000 |
-| 10% | 10,000 | 8,000 |
+| 10% | 10,000 | 108,000 |
 
 The dataset contains one class: `ship`.
 
